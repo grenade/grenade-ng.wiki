@@ -17,6 +17,6 @@ Clone
 git clone http://github.com/grenade/grenade-ng.git
 cd grenade-ng
 git submodule update --init --recursive
-npm install --verbose
+npm install --verbose # repeat if it errors. :)
 bower update --verbose
 ```
