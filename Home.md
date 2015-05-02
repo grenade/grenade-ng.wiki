@@ -22,6 +22,7 @@ bower update --verbose
 ```
 Hack, hack, hack
 ```
+grunt build
 cd dist
 git add .
 git commit -m "dist submodule changes"
