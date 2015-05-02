@@ -20,3 +20,20 @@ git submodule update --init --recursive
 npm install --verbose # repeat if it errors. :)
 bower update --verbose
 ```
+Hack, hack, hack
+```
+cd dist
+git add .
+git commit -m "dist submodule changes"
+# if head is detached:
+git checkout -b temp
+git checkout -B master temp
+git branch -d temp
+# end: if head is detached
+git push origin master
+
+cd ..
+git add .
+git commit -m "master changes"
+git push origin master --recurse-submodules=on-demand
+```
